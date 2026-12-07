@@ -4,5 +4,5 @@
 /resume.pdf
   Cache-Control: public, max-age=0, must-revalidate
 
-/energy/resume.pdf
+/commodities/resume.pdf
   Cache-Control: public, max-age=0, must-revalidate

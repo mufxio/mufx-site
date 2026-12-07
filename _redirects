@@ -39,3 +39,7 @@
 /weekly-20260314.html    /floor36/weekly-20260314.html    301
 /mufx.css                /floor36/mufx.css                301
 /og-narrative-gap.png    /floor36/og-narrative-gap.png    301
+
+# energy → commodities rename (2026-12-06); keeps old links in emails and résumé working
+/energy    /commodities/    301
+/energy/*  /commodities/:splat  301
